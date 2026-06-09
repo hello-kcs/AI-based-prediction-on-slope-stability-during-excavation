@@ -1,0 +1,1 @@
+# AI-based-prediction-on-slope-stability-during-excavation
